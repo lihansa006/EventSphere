@@ -1,0 +1,111 @@
+{
+  "events": [
+    {
+      "id": "midsummer",
+      "title": "A Midsummer Night's Dream",
+      "category": "Drama & Arts",
+      "subtitle": "Classical Production",
+      "venue": "Victoria Hall",
+      "venueDetail": "Hanley",
+      "startsAt": "2026-02-14T19:30:00Z",
+      "capacity": 500,
+      "remaining": 42,
+      "priceMinor": 1850,
+      "bookingFeeMinor": 0,
+      "currency": "GBP",
+      "admission": "General Admission",
+      "image": "midsummer.jpg"
+    },
+    {
+      "id": "masterclass",
+      "title": "Distributed Systems Masterclass",
+      "category": "Academic & Tech",
+      "subtitle": "Specialist Workshop",
+      "venue": "Catalyst Innovation Hub",
+      "venueDetail": "Stoke-on-Trent",
+      "startsAt": "2026-02-25T14:00:00Z",
+      "capacity": 150,
+      "remaining": 35,
+      "priceMinor": 0,
+      "bookingFeeMinor": 0,
+      "currency": "GBP",
+      "admission": "Workshop Registration",
+      "image": "masterclass.jpg"
+    },
+    {
+      "id": "acoustic",
+      "owner": "demo-other-organiser",
+      "title": "Acoustic Night & Local Bands",
+      "category": "Live Concert",
+      "subtitle": "Showcase Evening",
+      "venue": "The Sugarmill",
+      "venueDetail": "Hanley",
+      "startsAt": "2026-02-20T20:00:00Z",
+      "capacity": 300,
+      "remaining": 20,
+      "priceMinor": 1200,
+      "bookingFeeMinor": 0,
+      "currency": "GBP",
+      "admission": "Standing Pass",
+      "image": "acoustic.jpg"
+    },
+    {
+      "id": "last-seat",
+      "title": "Last Seat Test Night",
+      "category": "Live Concert",
+      "venue": "The Sugarmill",
+      "startsAt": "2026-02-28T19:00:00Z",
+      "capacity": 10,
+      "remaining": 1,
+      "priceMinor": 500,
+      "bookingFeeMinor": 0,
+      "currency": "GBP",
+      "admission": "General Admission",
+      "image": "acoustic.jpg"
+    },
+    {
+      "id": "EVT-C401",
+      "owner": "usr_synthetic_org2",
+      "title": "Community Choir Evening",
+      "category": "Live Concert",
+      "venue": "Community Arts Hall",
+      "startsAt": "2026-12-12T19:00:00Z",
+      "capacity": 80,
+      "remaining": 80,
+      "priceMinor": 700,
+      "bookingFeeMinor": 0,
+      "currency": "GBP",
+      "admission": "General Admission"
+    }
+  ],
+  "reservations": [
+    {
+      "id": "RES-50001",
+      "owner": "usr_synthetic_other",
+      "eventId": "midsummer",
+      "quantity": 1,
+      "ticketType": "General Admission",
+      "status": "TICKET_ISSUED",
+      "totalMinor": 1850,
+      "currency": "GBP",
+      "reservedAt": "2026-02-01T12:00:00Z",
+      "confirmedAt": "2026-02-01T12:00:00Z",
+      "ticketIssuedAt": "2026-02-01T12:00:03Z",
+      "ticketIds": [
+        "TKT-2026-5000-0001"
+      ]
+    }
+  ],
+  "tickets": [
+    {
+      "id": "TKT-2026-5000-0001",
+      "owner": "usr_synthetic_other",
+      "attendeeName": "Other demo attendee",
+      "eventId": "midsummer",
+      "reservationId": "RES-50001",
+      "ticketType": "General Admission",
+      "status": "ISSUED",
+      "issuedAt": "2026-02-01T12:00:03Z"
+    }
+  ]
+}

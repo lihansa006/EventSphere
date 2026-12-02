@@ -1,0 +1,30 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+coverage/
+playwright-report/
+test-results/
+.DS_Store
+
+# AI coding agent files (kept local, not part of the submission)
+AGENTS.md
+.agents/
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+.codex/
+.cursor/
+.cursorrules
+.github/copilot-instructions.md
+.aider*
+.gemini/
+GEMINI.md
+.windsurf/
+.windsurfrules
+
+# Google Stitch design exports (local reference only)
+design/stitch/
+design/DESIGN.md
+design/screens/
